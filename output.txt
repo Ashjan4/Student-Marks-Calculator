@@ -1,0 +1,11 @@
+----- Student Result -----
+
+Enter Mathematics marks: 85
+Enter Python marks: 90
+Enter Chemistry marks: 75
+
+Total Marks: 250.0
+Average Marks: 83.33
+Grade: A
+
+----- End of Result -----
